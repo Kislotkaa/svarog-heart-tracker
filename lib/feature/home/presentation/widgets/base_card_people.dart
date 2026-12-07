@@ -37,8 +37,6 @@ class _BaseCardPeopleState extends State<BaseCardPeople> with SingleTickerProvid
 
   @override
   Widget build(BuildContext context) {
-    print(appSettings.greenZone);
-    print(appSettings.orangeZone);
     return StreamBuilder<dynamic>(
         stream: widget.deviceController.stream,
         builder: (context, snapshot) {

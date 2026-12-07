@@ -157,7 +157,7 @@ class BaseTextFieldWidget extends StatelessWidget {
               borderRadius: BorderRadius.circular(16),
               borderSide: BorderSide(
                 width: 1,
-                color: appTheme.textGrayColor.withOpacity(0.5),
+                color: appTheme.textGrayColor.withValues(alpha: 0.5),
               ),
             ),
             floatingLabelBehavior: FloatingLabelBehavior.auto,

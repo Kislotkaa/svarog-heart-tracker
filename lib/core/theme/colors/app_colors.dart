@@ -12,13 +12,13 @@ class AppDarkColors {
 
   // ТЕНИ
   static BoxShadow footerShadow = BoxShadow(
-    color: shadow.withOpacity(0.3),
+    color: shadow.withValues(alpha: 0.3),
     offset: const Offset(0, -6),
     blurRadius: 30,
   );
 
   static BoxShadow cardShadow = BoxShadow(
-    color: shadow.withOpacity(0.08),
+    color: shadow.withValues(alpha: 0.08),
     offset: const Offset(0, 6),
     blurRadius: 30,
   );
@@ -34,13 +34,13 @@ class AppLightColors {
 
   // ТЕНИ
   static BoxShadow footerShadow = BoxShadow(
-    color: shadow.withOpacity(0.3),
+    color: shadow.withValues(alpha: 0.3),
     offset: const Offset(0, -6),
     blurRadius: 30,
   );
 
   static BoxShadow cardShadow = BoxShadow(
-    color: shadow.withOpacity(0.08),
+    color: shadow.withValues(alpha: 0.08),
     offset: const Offset(0, 6),
     blurRadius: 30,
   );

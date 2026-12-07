@@ -50,15 +50,14 @@ String? dateFormatDuration(DateTime? start, DateTime? end) {
 
 String dateFormatDefault(DateTime? date) {
   if (date == null) return 'Дата не указана';
-  var _now = DateTime.now();
-  var _date = date;
+  var now = DateTime.now();
 
-  int dateYear = _now.year - _date.year;
-  int dateMonth = _now.month - _date.month;
-  int dateDay = _now.day - _date.day;
-  int dateHour = _now.hour - _date.hour;
-  int dateMinute = _now.minute - _date.minute;
-  int dateSecound = _now.second - _date.second;
+  int dateYear = now.year - date.year;
+  int dateMonth = now.month - date.month;
+  int dateDay = now.day - date.day;
+  int dateHour = now.hour - date.hour;
+  int dateMinute = now.minute - date.minute;
+  int dateSecound = now.second - date.second;
 
   if (dateYear >= 1) return _dateFormatYear(date);
   if (dateMonth >= 1) return _dateFormatMonth(date);

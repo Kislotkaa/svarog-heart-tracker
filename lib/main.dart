@@ -22,8 +22,6 @@ Future<void> main() async {
         const App(),
       ),
     );
-
-    runApp(const App());
   }, (e, s) async {
     log(e.toString());
     log(s.toString());

@@ -260,18 +260,18 @@ class BaseHistoryStatsWidget extends StatelessWidget {
                           height: 105,
                           child: LineChart(
                             LineChartData(
-                              gridData: FlGridData(
+                              gridData: const FlGridData(
                                 show: false,
                               ),
                               titlesData: FlTitlesData(
                                 show: true,
-                                rightTitles: AxisTitles(
+                                rightTitles: const AxisTitles(
                                   sideTitles: SideTitles(showTitles: false),
                                 ),
-                                topTitles: AxisTitles(
+                                topTitles: const AxisTitles(
                                   sideTitles: SideTitles(showTitles: false),
                                 ),
-                                bottomTitles: AxisTitles(
+                                bottomTitles: const AxisTitles(
                                   sideTitles: SideTitles(
                                     showTitles: false,
                                   ),
@@ -295,7 +295,7 @@ class BaseHistoryStatsWidget extends StatelessWidget {
                                   color: appTheme.errorColor,
                                   barWidth: 1,
                                   isStrokeCapRound: true,
-                                  dotData: FlDotData(
+                                  dotData: const FlDotData(
                                     show: false,
                                   ),
                                   belowBarData: BarAreaData(

@@ -27,6 +27,8 @@ AppRouter get router => sl<AppRouter>();
 
 @AutoRouterConfig(replaceInRouteName: 'Page,Route')
 class AppRouter extends _$AppRouter {
+  AppRouter({super.navigatorKey});
+
   @override
   List<AutoRoute> get routes => [
         CustomRoute(
@@ -106,7 +108,7 @@ class AppRouter extends _$AppRouter {
           page: ConfirmDialogRoute.page,
           durationInMilliseconds: 150,
           opaque: false,
-          barrierColor: appTheme.revertBasicColor.withOpacity(0.5),
+          barrierColor: appTheme.revertBasicColor.withValues(alpha: 0.5),
           transitionsBuilder: TransitionsBuilders.fadeIn,
         ),
         CustomRoute(
@@ -114,7 +116,7 @@ class AppRouter extends _$AppRouter {
           page: EditDialogRoute.page,
           durationInMilliseconds: 150,
           opaque: false,
-          barrierColor: appTheme.revertBasicColor.withOpacity(0.5),
+          barrierColor: appTheme.revertBasicColor.withValues(alpha: 0.5),
           transitionsBuilder: TransitionsBuilders.fadeIn,
         ),
         CustomRoute(
@@ -122,7 +124,7 @@ class AppRouter extends _$AppRouter {
           page: ZoneEditRoute.page,
           durationInMilliseconds: 150,
           opaque: false,
-          barrierColor: appTheme.revertBasicColor.withOpacity(0.5),
+          barrierColor: appTheme.revertBasicColor.withValues(alpha: 0.5),
           transitionsBuilder: TransitionsBuilders.fadeIn,
         ),
         CustomRoute(
@@ -130,7 +132,7 @@ class AppRouter extends _$AppRouter {
           page: ChooseNameDialogRoute.page,
           durationInMilliseconds: 150,
           opaque: false,
-          barrierColor: appTheme.revertBasicColor.withOpacity(0.5),
+          barrierColor: appTheme.revertBasicColor.withValues(alpha: 0.5),
           transitionsBuilder: TransitionsBuilders.fadeIn,
         ),
         CustomRoute(

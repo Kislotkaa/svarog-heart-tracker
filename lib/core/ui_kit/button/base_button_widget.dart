@@ -56,7 +56,7 @@ class BaseButtonWidget extends StatelessWidget {
           : MaterialButton(
               shape: getShape,
               elevation: 0,
-              disabledColor: appTheme.primaryColor.withOpacity(0.4),
+              disabledColor: appTheme.primaryColor.withValues(alpha: 0.4),
               splashColor: visualFeedBack ? appTheme.primaryColor : Colors.transparent,
               focusElevation: 0,
               hoverElevation: 0,
@@ -80,24 +80,24 @@ class BaseButtonWidget extends StatelessWidget {
   }
 
   ButtonStyle buttonOutLineStyle(context) => ButtonStyle(
-        textStyle: MaterialStateProperty.all(
+        textStyle: WidgetStateProperty.all(
           appTheme.textTheme.bodySemibold16,
         ),
-        shape: MaterialStateProperty.all(
+        shape: WidgetStateProperty.all(
           RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
           ),
         ),
-        side: MaterialStateProperty.all(
+        side: WidgetStateProperty.all(
           BorderSide(
-            color: onPressed == null ? appTheme.textGrayColor.withOpacity(0.3) : appTheme.textGrayColor,
+            color: onPressed == null ? appTheme.textGrayColor.withValues(alpha: 0.3) : appTheme.textGrayColor,
           ),
         ),
         enableFeedback: false,
-        overlayColor: MaterialStateProperty.all(appTheme.grayColor.withOpacity(0.2)),
-        elevation: MaterialStateProperty.all(0),
-        foregroundColor: MaterialStateProperty.all(
-          onPressed == null ? appTheme.alwaysBlackColor.withOpacity(0.4) : appTheme.alwaysBlackColor,
+        overlayColor: WidgetStateProperty.all(appTheme.grayColor.withValues(alpha: 0.2)),
+        elevation: WidgetStateProperty.all(0),
+        foregroundColor: WidgetStateProperty.all(
+          onPressed == null ? appTheme.alwaysBlackColor.withValues(alpha: 0.4) : appTheme.alwaysBlackColor,
         ),
       );
 

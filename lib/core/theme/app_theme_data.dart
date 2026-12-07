@@ -8,7 +8,7 @@ class AppThemeData {
   static final ThemeData dark = ThemeData.dark().copyWith(
     appBarTheme: AppBarTheme(
       elevation: 0,
-      color: AppStaticColors.black,
+      backgroundColor: AppStaticColors.black,
       iconTheme: const IconThemeData(
         color: AppStaticColors.white,
       ),
@@ -123,7 +123,7 @@ class AppThemeData {
   static final ThemeData light = ThemeData.light().copyWith(
     appBarTheme: AppBarTheme(
       elevation: 0,
-      color: AppStaticColors.white,
+      backgroundColor: AppStaticColors.white,
       iconTheme: const IconThemeData(
         color: AppLightColors.text,
       ),

@@ -17,7 +17,7 @@ class BaseIconButtonWidget extends StatelessWidget {
       padding: const EdgeInsets.all(16),
       color: appTheme.basicColor,
       style: ButtonStyle(
-        backgroundColor: MaterialStatePropertyAll(appTheme.revertBasicColor),
+        backgroundColor: WidgetStatePropertyAll(appTheme.revertBasicColor),
       ),
       onPressed: () {
         HapticFeedback.lightImpact();
