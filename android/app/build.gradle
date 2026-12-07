@@ -40,12 +40,12 @@ android {
 
     compileOptions {
         coreLibraryDesugaringEnabled true
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
     }
 
     kotlinOptions {
-        jvmTarget = '1.8'
+        jvmTarget = '11'
     }
 
     sourceSets {
@@ -54,7 +54,7 @@ android {
 
     defaultConfig {
         applicationId "com.notanapps.svarog_heart_tracker"
-        minSdkVersion 23 // flutter.minSdkVersion
+        minSdkVersion flutter.minSdkVersion
         targetSdkVersion 34 // flutter.targetSdkVersion
         multiDexEnabled true
         versionCode flutterVersionCode.toInteger()

@@ -2,7 +2,7 @@ buildscript {
     ext {
         agp_version = '8.7.2'
     }
-    ext.kotlin_version = '2.0.21'
+    ext.kotlin_version = '2.1.0'
     repositories {
         google()
         mavenCentral()
@@ -27,6 +27,25 @@ subprojects {
 }
 subprojects {
     project.evaluationDependsOn(':app')
+}
+
+gradle.projectsEvaluated {
+    subprojects.findAll { it.plugins.hasPlugin('com.android.library') }.each { library ->
+        // Keep older plugins compatible with the project's Java compiler.
+        library.tasks.withType(JavaCompile).configureEach { compileTask ->
+            if (JavaVersion.toVersion(compileTask.sourceCompatibility) == JavaVersion.VERSION_1_8) {
+                compileTask.sourceCompatibility = JavaVersion.VERSION_11.toString()
+            }
+            if (JavaVersion.toVersion(compileTask.targetCompatibility) == JavaVersion.VERSION_1_8) {
+                compileTask.targetCompatibility = JavaVersion.VERSION_11.toString()
+            }
+        }
+        library.tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach { compileTask ->
+            if (compileTask.kotlinOptions.jvmTarget == '1.8') {
+                compileTask.kotlinOptions.jvmTarget = '11'
+            }
+        }
+    }
 }
 
 tasks.register("clean", Delete) {

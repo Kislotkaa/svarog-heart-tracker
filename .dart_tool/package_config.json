@@ -603,13 +603,13 @@
     },
     {
       "name": "sentry",
-      "rootUri": "file:///Users/maksimfeduskin/.pub-cache/hosted/pub.dev/sentry-8.10.1",
+      "rootUri": "file:///Users/maksimfeduskin/.pub-cache/hosted/pub.dev/sentry-8.14.2",
       "packageUri": "lib/",
       "languageVersion": "2.17"
     },
     {
       "name": "sentry_flutter",
-      "rootUri": "file:///Users/maksimfeduskin/.pub-cache/hosted/pub.dev/sentry_flutter-8.10.1",
+      "rootUri": "file:///Users/maksimfeduskin/.pub-cache/hosted/pub.dev/sentry_flutter-8.14.2",
       "packageUri": "lib/",
       "languageVersion": "2.17"
     },
