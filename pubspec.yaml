@@ -41,9 +41,6 @@ dependencies:
   # Маска для текстового поля
   mask_text_input_formatter: ^2.9.0
 
-  # Краш анатлитика
-  sentry_flutter: ^8.14.2
-
   # Работа с блютузом
   flutter_blue_plus: ^1.34.5
 

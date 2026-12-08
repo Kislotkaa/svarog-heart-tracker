@@ -2,7 +2,6 @@ import 'dart:developer';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:sentry_flutter/sentry_flutter.dart';
 import 'package:svarog_heart_tracker/app.dart';
 import 'package:svarog_heart_tracker/core/ui_kit/app_snackbar.dart';
 
@@ -23,7 +22,6 @@ class ErrorHandler {
     } else {
       log(e.toString());
       log(s.toString());
-      Sentry.captureException(e, stackTrace: s);
     }
   }
 }
